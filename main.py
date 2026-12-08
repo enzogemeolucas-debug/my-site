@@ -23,5 +23,8 @@ def home():
 @app.route('/fato')
 def fato():
     return f"<h1>Fatos sobre dependencias tecnologicas</h1><p>{choice(fatos)}</p>"
+@app.route('/cara_ou_coroa')
+def caraoucoroa():
+    return f"<h1>{random.choice(['cara', 'coroa'])}</h1>"
 
 app.run(debug=True, port=8080, host='0.0.0.0')
